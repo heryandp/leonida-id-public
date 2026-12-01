@@ -4,15 +4,15 @@
   "payloads": [
     {
       "id": "leonida-id",
-      "name": "LeonidaID",
-      "filename": "LeonidaID.elf",
-      "url": "https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf",
+      "name": "LeonidaID_ID",
+      "filename": "LeonidaID_ID.elf",
+      "url": "https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID_ID.elf",
       "version": "0.1.0",
       "author": "hax0rnesia",
       "description": "GTA VI PS5 Indonesian Subtitle & UI Patch (L1+R1+Down: ON/OFF)",
       "category": "Game Patches",
       "icon_key": "leonida-id",
-      "checksum": "3eeffdb1f5e2d40cf09b9e66c5a24f57294c80340bb9bc957d2425e518ec6fa4"
+      "checksum": "df2a9ca95ed0f6dc544e994dd61a6d34f3bbbdabc39c25e6269a1a28b05270e3"
     }
   ]
 }

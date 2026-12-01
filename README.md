@@ -43,9 +43,9 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 | Language | Style / Dialect | Payload File | Version | Status | Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Indonesian** | Casual Everyday (`gue` / `lo`) | `LeonidaID.elf` | `v0.1.0` | Released | [LeonidaID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) |
-| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | `LeonidaJV.elf` | `v0.1.0` | In Progress | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
-| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | `LeonidaSU.elf` | `v0.1.0` | Planned | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
+| **Indonesian** | Casual Everyday (`gue` / `lo`) | `LeonidaID_ID.elf` | `v0.1.0` | Released | [LeonidaID_ID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID_ID.elf) |
+| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | `LeonidaID_JV.elf` | `v0.1.0` | In Progress | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
+| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | `LeonidaID_SU.elf` | `v0.1.0` | Planned | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
 
 ---
 
