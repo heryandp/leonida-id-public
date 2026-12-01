@@ -43,9 +43,9 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 | Language | Style / Dialect | Status | Download |
 | :--- | :--- | :--- | :--- |
-| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`v0.1.0`) | [LeonidaID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) |
-| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | In Progress | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
-| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Planned | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
+| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`100%`) | [LeonidaID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) |
+| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [LeonidaID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) |
+| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | In Progress (`47%`) | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
 
 ---
 
