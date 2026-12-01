@@ -47,6 +47,8 @@ Street names, character names, brands, and button icons stay intact so everythin
 | **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [LeonidaID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) |
 | **Sundanese** | Loma / Kasar (`aing` / `maneh`) | In Progress (`47%`) | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
 
+> **Transparency Note:** All translations in this project are generated using LLMs (**gpt-6-luna** and **haiku5.5**) with custom dialect guidelines and automated tag validation. If you spot awkward phrasing or translation errors in-game, feedback and reports are welcome.
+
 ---
 
 ## How to Install
