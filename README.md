@@ -31,6 +31,7 @@ Because Indonesian, Javanese, and Sundanese all use standard Latin script native
 | :--- | :--- |
 | **Target Game** | Grand Theft Auto VI (`EP1004-PPSA38500_00`) |
 | **Supported Version** | `01.002.001` |
+| **Text Coverage** | **575,120 entries** across all 3 English archives: `american_final.rpf` (Core/UI/HUD: `323,543`), `american_story000.rpf` (Story/Missions/NPC: `249,858`), `american_minigame000.rpf` (`1,719`) |
 | **Patch Method** | Runtime memory hook via POSIX shared memory (`/gta6id`) — zero disk modification |
 | **In-Game Toggle** | Press **`L1 + R1 + D-Pad Down`** anytime to switch translation **ON / OFF** in real time |
 | **PS5 Native Toast** | Displays native PS5 notification on startup and on every ON/OFF toggle |
@@ -89,7 +90,7 @@ If you enjoy playing GTA VI in Indonesian, Javanese, or Sundanese and want to su
 
 **[https://saweria.co/heryandp](https://saweria.co/heryandp)**
 
-*Every contribution directly helps complete all 267,000+ game strings and maintain free PS5 releases for the community.*
+*Every contribution directly helps complete all 575,000+ game entries and maintain free PS5 releases for the community.*
 
 </div>
 
