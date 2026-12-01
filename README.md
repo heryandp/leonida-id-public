@@ -45,7 +45,7 @@ Because Indonesian, Javanese, and Sundanese all use standard Latin script native
 
 | Language | Dialect / Style | Payload File | Version | Status | Download |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Indonesian** | Casual Urban (`gue` / `lo`), full RAGE tag preservation | `LeonidaID.elf` | `v0.1.0` | In Progress | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
+| **Indonesian** | Casual Urban (`gue` / `lo`), full RAGE tag preservation | `LeonidaID.elf` | `v0.1.0` | Released | [LeonidaID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) |
 | **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | `LeonidaJV.elf` | `v0.1.0` | In Progress | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
 | **Sundanese** | Loma / Kasar (`aing` / `maneh`) | `LeonidaSU.elf` | `v0.1.0` | Planned | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
 
