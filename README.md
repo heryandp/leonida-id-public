@@ -51,6 +51,28 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 ---
 
+## Screenshots
+
+<table>
+  <tr>
+    <td><a href="assets/screenshots/screenshot_01.jpg"><img src="assets/screenshots/screenshot_01.jpg" alt="LeonidaID Screenshot 1" /></a></td>
+    <td><a href="assets/screenshots/screenshot_02.jpg"><img src="assets/screenshots/screenshot_02.jpg" alt="LeonidaID Screenshot 2" /></a></td>
+    <td><a href="assets/screenshots/screenshot_03.jpg"><img src="assets/screenshots/screenshot_03.jpg" alt="LeonidaID Screenshot 3" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="assets/screenshots/screenshot_04.jpg"><img src="assets/screenshots/screenshot_04.jpg" alt="LeonidaID Screenshot 4" /></a></td>
+    <td><a href="assets/screenshots/screenshot_05.jpg"><img src="assets/screenshots/screenshot_05.jpg" alt="LeonidaID Screenshot 5" /></a></td>
+    <td><a href="assets/screenshots/screenshot_06.jpg"><img src="assets/screenshots/screenshot_06.jpg" alt="LeonidaID Screenshot 6" /></a></td>
+  </tr>
+  <tr>
+    <td><a href="assets/screenshots/screenshot_07.jpg"><img src="assets/screenshots/screenshot_07.jpg" alt="LeonidaID Screenshot 7" /></a></td>
+    <td><a href="assets/screenshots/screenshot_08.jpg"><img src="assets/screenshots/screenshot_08.jpg" alt="LeonidaID Screenshot 8" /></a></td>
+    <td><a href="assets/screenshots/screenshot_09.jpg"><img src="assets/screenshots/screenshot_09.jpg" alt="LeonidaID Screenshot 9" /></a></td>
+  </tr>
+</table>
+
+---
+
 ## How to Install
 
 ### Option 1 — PS5 Payload Manager (Recommended)
