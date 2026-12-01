@@ -32,20 +32,20 @@ Street names, character names, brands, and button icons stay intact so everythin
 | **Game & Version** | Grand Theft Auto VI (`EP1004-PPSA38500_00`, v`01.002.001`) |
 | **Coverage** | **575,000+ lines** covering Story, Missions, NPCs, Cutscenes, Menus, HUD, and Minigames |
 | **Safe & Clean** | Runs in memory — your original game files stay untouched |
-| **Instant Toggle** | Press **`L1 + R1 + D-Pad Down`** anytime to switch translation **ON / OFF** |
-| **On-Screen Status** | Shows a native PS5 notification when active and whenever you toggle ON/OFF |
+| **Instant Switcher** | Press **`L1 + R1 + D-Pad Down`** anytime to cycle **Indonesian → Javanese → Sundanese → OFF (English)** |
+| **On-Screen Status** | Shows a native PS5 notification when active and whenever you switch languages |
 | **Trainer Friendly** | Works smoothly alongside `LeonidaLoader` |
 | **Author** | `hax0rnesia` |
 
 ---
 
-## Release Files
+## Included Languages (All-in-One `LeonidaID.elf`)
 
-| Language | Style / Dialect | Payload File | Version | Status | Download |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Indonesian** | Casual Everyday (`gue` / `lo`) | `LeonidaID_ID.elf` | `v0.1.0` | Released | [LeonidaID_ID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID_ID.elf) |
-| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | `LeonidaID_JV.elf` | `v0.1.0` | In Progress | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
-| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | `LeonidaID_SU.elf` | `v0.1.0` | Planned | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
+| Language | Style / Dialect | Status | Download |
+| :--- | :--- | :--- | :--- |
+| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`v0.1.0`) | [LeonidaID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) |
+| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | In Progress | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
+| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Planned | [Releases](https://github.com/heryandp/leonida-id-public/releases) |
 
 ---
 
@@ -63,7 +63,7 @@ Street names, character names, brands, and button icons stay intact so everythin
 ### Option 2 — Manual ELF Loader
 1. Download the `.elf` file from [Releases](https://github.com/heryandp/leonida-id-public/releases).
 2. Send it to your PS5 using any ELF loader (port `9021`) before or during the game.
-3. Wait for the PS5 notification: `LeonidaID aktif (L1+R1+Bawah: ON/OFF)`.
+3. Wait for the PS5 notification: `LeonidaID aktif: Bahasa Indonesia (L1+R1+Bawah: Ganti/OFF)`.
 
 ---
 
@@ -71,7 +71,7 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 | Button Combo | Action |
 | :--- | :--- |
-| **`L1 + R1 + D-Pad Down`** | Toggle translation **ON** (Local Language) / **OFF** (Original English) |
+| **`L1 + R1 + D-Pad Down`** | Cycle languages (**Indonesian → Javanese → Sundanese → OFF / English**) |
 
 > **Tip:** Subtitles update immediately on the next line; menus refresh when you switch tabs or reopen them.
 
