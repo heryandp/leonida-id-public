@@ -43,8 +43,9 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 ## Known Issues & Compatibility
 
-- **Leonida Trainer Conflict:** The current version conflicts with **Leonida Trainer** — do not run them together.
-- **CheatRunner Only:** For the current release, **CheatRunner** is the only supported companion runner/trainer.
+- **Leonida Trainer Conflict (`v0.1.0`):** The stable `v0.1.0` release conflicts with **Leonida Trainer** — do not run them together.
+- **CheatRunner Only (`v0.1.0`):** For the stable `v0.1.0` release, **CheatRunner** is the only supported companion runner/trainer.
+- **Experimental Compatibility Test ([v0.2.0beta](https://github.com/heryandp/leonida-id-public/releases/tag/v0.2.0beta)):** A pre-release `v0.2.0beta` is available for testing compatibility alongside **Leonida Trainer (`LeonidaLoader`)** and **VI-Patch**. It is marked beta while awaiting hardware verification; PS5 Payload Manager stays on stable `v0.1.0` until confirmed.
 - **Translation Scope:** This payload only patches in-game text and subtitles. It does **not** fix game bugs, crashes, or frame-rate/performance issues.
 
 ---
