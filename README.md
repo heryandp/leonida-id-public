@@ -117,6 +117,17 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 ---
 
+## Companion Mod — LeonidaID Radio
+
+Want to listen to **live Indonesian FM radio** while driving around Leonida? Check out our companion PS5 payload **[LeonidaID Radio (`heryandp/leonida-id-radio-public`)](https://github.com/heryandp/leonida-id-radio-public)**:
+
+- **52 Live Indonesian Stations** (`HTTP` & `HTTPS` MP3 — Hardrock FM, I-Radio, Trax FM, Prambors, Elshinta, RRI Pro 1, Global Radio, V Radio, RDI, Dahlia FM, Suara Giri, and more)
+- **Native Radio Wheel + Controller & Web UI**: Switch stations in-game with **`L3 + D-Pad Left / Right`** or via mobile/PC browser at `http://<PS5-IP>:9095`
+- **Runs Alongside LeonidaID**: Separate ELF & lock port, compatible with `LeonidaID.elf` and `nanoDNS`
+- **Download**: **[v0.1.0-alpha (Pre-release)](https://github.com/heryandp/leonida-id-radio-public/releases/tag/v0.1.0-alpha)**
+
+---
+
 ## Support the Project
 
 Enjoying GTA VI in Indonesian or looking forward to the Javanese and Sundanese editions? Support the project on **Saweria** to help cover translation costs and keep future updates free for everyone:
