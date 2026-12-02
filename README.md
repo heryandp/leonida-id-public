@@ -34,7 +34,7 @@ Street names, character names, brands, and button icons stay intact so everythin
 | **Game & Version** | Grand Theft Auto VI (`EP1004-PPSA38500_00`, v`01.002.001`) |
 | **Coverage** | **575,000+ lines** covering Story, Missions, NPCs, Cutscenes, Menus, HUD, and Minigames |
 | **Safe & Clean** | Runs in memory — your original game files stay untouched |
-| **Instant Switcher** | Press **`L1 + R1 + D-Pad Down`** anytime to cycle **Indonesian → Javanese → Sundanese → OFF (English)** |
+| **Instant Switcher** | Press **`L1 + R1 + D-Pad Down`** anytime to cycle **Indonesian → Javanese → Sundanese → Minang (`v0.2.0beta`) → OFF (English)** |
 | **On-Screen Status** | Shows a native PS5 notification when active and whenever you switch languages |
 | **Compatibility** | Works with **CheatRunner** (currently conflicts with **Leonida Trainer**) |
 | **Author** | `hax0rnesia` |
@@ -50,13 +50,14 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 ---
 
-## Included Languages (All-in-One `LeonidaID.elf`)
+## Included Languages (All-in-One `LeonidaID.elf` & Standalone `LeonidaID_<CODE>.elf`)
 
 | Language | Style / Dialect | Status | Download |
 | :--- | :--- | :--- | :--- |
-| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`100%`) | [v0.1.0 (Stable)](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) · [v0.2.0beta (Experimental)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID.elf) |
-| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [v0.1.0 (Stable)](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) · [v0.2.0beta (Experimental)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID.elf) |
-| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Included (`100%`) | [v0.1.0 (Stable)](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) · [v0.2.0beta (Experimental)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID.elf) |
+| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`100%`) | [v0.1.0 (All-in-One)](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) · [v0.2.0beta (All-in-One)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID.elf) · [LeonidaID_ID.elf (v0.2.0beta)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID_ID.elf) |
+| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [v0.1.0 (All-in-One)](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) · [v0.2.0beta (All-in-One)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID.elf) · [LeonidaID_JV.elf (v0.2.0beta)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID_JV.elf) |
+| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Included (`100%`) | [v0.1.0 (All-in-One)](https://github.com/heryandp/leonida-id-public/releases/download/v0.1.0/LeonidaID.elf) · [v0.2.0beta (All-in-One)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID.elf) · [LeonidaID_SU.elf (v0.2.0beta)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID_SU.elf) |
+| **Minang** | Baso Minang (`awak` / `waang`) | Included (`100%`, `v0.2.0beta`) | [v0.2.0beta (All-in-One)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID.elf) · [LeonidaID_MIN.elf (v0.2.0beta)](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0beta/LeonidaID_MIN.elf) |
 
 > **Transparency Note:** All translations in this project are generated using LLMs (**gpt-6-luna** and **haiku5.5**) with custom dialect guidelines and automated tag validation. If you spot awkward phrasing or translation errors in-game, feedback and reports are welcome.
 
@@ -111,7 +112,7 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 | Button Combo | Action |
 | :--- | :--- |
-| **`L1 + R1 + D-Pad Down`** | Cycle languages (**Indonesian → Javanese → Sundanese → OFF / English**) |
+| **`L1 + R1 + D-Pad Down`** | Cycle languages (**Indonesian → Javanese → Sundanese → Minang (`v0.2.0beta`) → OFF / English**) |
 
 > **Tip:** Subtitles update immediately on the next line; menus refresh when you switch tabs or reopen them.
 
