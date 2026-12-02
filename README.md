@@ -23,6 +23,8 @@
 
 Street names, character names, brands, and button icons stay intact so everything remains clear and authentic to the game.
 
+> **Important — Subtitles & Text Only:** **LeonidaID** is strictly a language translation mod (subtitles, dialogue, menus, and HUD). It does **not** include any performance fixes, FPS boosts, game bug fixes, or trainer/cheat features.
+
 ---
 
 ## Highlights
@@ -34,8 +36,16 @@ Street names, character names, brands, and button icons stay intact so everythin
 | **Safe & Clean** | Runs in memory — your original game files stay untouched |
 | **Instant Switcher** | Press **`L1 + R1 + D-Pad Down`** anytime to cycle **Indonesian → Javanese → Sundanese → OFF (English)** |
 | **On-Screen Status** | Shows a native PS5 notification when active and whenever you switch languages |
-| **Trainer Friendly** | Works smoothly alongside `LeonidaLoader` |
+| **Compatibility** | Works with **CheatRunner** (currently conflicts with **Leonida Trainer**) |
 | **Author** | `hax0rnesia` |
+
+---
+
+## Known Issues & Compatibility
+
+- **Leonida Trainer Conflict:** The current version conflicts with **Leonida Trainer** — do not run them together.
+- **CheatRunner Only:** For the current release, **CheatRunner** is the only supported companion runner/trainer.
+- **Translation Scope:** This payload only patches in-game text and subtitles. It does **not** fix game bugs, crashes, or frame-rate/performance issues.
 
 ---
 
