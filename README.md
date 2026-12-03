@@ -47,6 +47,7 @@ Street names, character names, brands, and button icons stay intact so everythin
 - **Load Order with `LPZ-Framegen`:** Launch **`LeonidaID_<CODE>.elf` before `LPZ-Framegen`** so `L1 + R1 + D-Pad Down` remains active even if `LPZ` is disabled mid-game.
 - **Translation Polish (`v0.2.1`):** Contextual cleanup across `id`, `jv`, `su`, and `min` replacing awkward literal `"tai"` / `"taek"` / `"tahi"` expressions with natural equivalents (`sial` / `sialan` / `omong kosong` / `urusan`).
 - **Companions Supported (`v0.2.1` Fix):** Replaced `kernel_mprotect` with direct physical CR3+dmap writes (`phys_rw`, FW `1.00–13.60`), added a 3-second startup wait after `eboot.bin` detection, and placed LeonidaID high-to-low in `.text` (`0x08f6b400..0x08f6b97f`) so it never collides with **VI-Patch** (`Weather fix` `0x0936a400`, `Freecam`), **ps-patch-system**, **LPZ-Framegen**, **LeonidaLoader**, **BackPork**, **CheatRunner**, or **LeonidaID Radio**.
+- **Safe-Memory Conflict Protection (`v0.2.1`):** Before patching and during runtime (~2s watchdog), verifies `.bss`, `.text` cave, and all `144` `FindTextEntry` callsites. If another mod conflicts or overwrites the cave, **LeonidaID** restores active hooks cleanly, frees `/gta6id` shared memory (`munmap`/`shm_unlink`) with zero leak, shows a PS5 debug popup (`Cek /data/GTA6-ID/patch.log`), and exits only the `.elf` without crashing the game.
 - **Translation Scope:** This payload only patches in-game text and subtitles. It does **not** fix game bugs, crashes, or frame-rate/performance issues.
 
 ---
@@ -56,7 +57,7 @@ Street names, character names, brands, and button icons stay intact so everythin
 | Language | Style / Dialect | Status | Download (`v0.2.1`) |
 | :--- | :--- | :--- | :--- |
 | **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`100%`) | [LeonidaID_ID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_ID.elf) (`26.00 MiB`) |
-| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [LeonidaID_JV.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_JV.elf) (`26.65 MiB`) |
+| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [LeonidaID_JV.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_JV.elf) (`26.67 MiB`) |
 | **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Included (`100%`) | [LeonidaID_SU.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_SU.elf) (`27.26 MiB`) |
 | **Minang** | Baso Minang (`awak` / `waang`) | Included (`100%`) | [LeonidaID_MIN.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_MIN.elf) (`26.19 MiB`) |
 
