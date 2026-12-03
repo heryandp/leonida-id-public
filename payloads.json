@@ -53,6 +53,19 @@
       "icon_key": "leonida-id",
       "checksum": "3b2eff8afacda4cd945368e3cf6ca03482324803eb5b24df61caf7de57309142",
       "last_update": "2026-12-03"
+    },
+    {
+      "id": "leonida-id-btw",
+      "name": "LeonidaID (Betawi)",
+      "filename": "LeonidaID_BTW.elf",
+      "url": "https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_BTW.elf",
+      "version": "0.2.1",
+      "author": "hax0rnesia",
+      "description": "GTA VI PS5 Betawi Subtitle Patch (L1+R1+Down: ON/OFF)",
+      "category": "Game Patches",
+      "icon_key": "leonida-id",
+      "checksum": "e006d35db06e7c79a3b259d465e72c1a43551ed4e00576e25270a2b01bb11dbd",
+      "last_update": "2026-12-04"
     }
   ]
 }
