@@ -6,7 +6,7 @@
 
 **Indonesian & Regional Language Subtitles, Menus, and HUD for Grand Theft Auto VI (PS5)**
 
-[![Version](https://img.shields.io/badge/Version-v0.2.0-ff4b91?style=for-the-badge)](https://github.com/heryandp/leonida-id-public/releases/tag/v0.2.0)
+[![Version](https://img.shields.io/badge/Version-v0.2.1-ff4b91?style=for-the-badge)](https://github.com/heryandp/leonida-id-public/releases/tag/v0.2.1)
 [![Platform](https://img.shields.io/badge/Platform-PS5-0070d1?style=for-the-badge&logo=playstation)](https://github.com/heryandp/leonida-id-public)
 [![Title ID](https://img.shields.io/badge/Title%20ID-PPSA38500-7c3aed?style=for-the-badge)](https://github.com/heryandp/leonida-id-public)
 [![Author](https://img.shields.io/badge/Author-hax0rnesia-1f2937?style=for-the-badge)](https://github.com/heryandp/leonida-id-public)
@@ -43,21 +43,22 @@ Street names, character names, brands, and button icons stay intact so everythin
 
 ## Known Issues & Compatibility
 
-- **Standalone ELFs Only (`v0.2.0`):** Starting in `v0.2.0`, the `105 MiB` All-in-One package is discontinued due to PS5 memory pressure (`CE-108255-1`). Pick the single-language `.elf` you want (`~26–27 MiB` each).
+- **Standalone ELFs Only (`v0.2.0+`):** Starting in `v0.2.0`, the `105 MiB` All-in-One package is discontinued due to PS5 memory pressure (`CE-108255-1`). Pick the single-language `.elf` you want (`~26–27 MiB` each).
 - **Load Order with `LPZ-Framegen`:** Launch **`LeonidaID_<CODE>.elf` before `LPZ-Framegen`** so `L1 + R1 + D-Pad Down` remains active even if `LPZ` is disabled mid-game.
-- **Companions Supported (`v0.2.0`):** Non-overlapping `.text` cave & `.bss` slot layout with **LPZ-Framegen**, **LeonidaLoader**, **VI-Patch**, **BackPork**, **CheatRunner**, and **LeonidaID Radio**.
+- **Translation Polish (`v0.2.1`):** Contextual cleanup across `id`, `jv`, `su`, and `min` replacing awkward literal `"tai"` / `"taek"` / `"tahi"` expressions with natural equivalents (`sial` / `sialan` / `omong kosong` / `urusan`).
+- **Companions Supported (`v0.2.0+`):** Non-overlapping `.text` cave & `.bss` slot layout with **LPZ-Framegen**, **LeonidaLoader**, **VI-Patch**, **BackPork**, **CheatRunner**, and **LeonidaID Radio**.
 - **Translation Scope:** This payload only patches in-game text and subtitles. It does **not** fix game bugs, crashes, or frame-rate/performance issues.
 
 ---
 
-## Included Languages (`v0.2.0` Standalone Editions)
+## Included Languages (`v0.2.1` Standalone Editions)
 
-| Language | Style / Dialect | Status | Download (`v0.2.0`) |
+| Language | Style / Dialect | Status | Download (`v0.2.1`) |
 | :--- | :--- | :--- | :--- |
-| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`100%`) | [LeonidaID_ID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0/LeonidaID_ID.elf) (`25.97 MiB`) |
-| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [LeonidaID_JV.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0/LeonidaID_JV.elf) (`26.64 MiB`) |
-| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Included (`100%`) | [LeonidaID_SU.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0/LeonidaID_SU.elf) (`27.23 MiB`) |
-| **Minang** | Baso Minang (`awak` / `waang`) | Included (`100%`) | [LeonidaID_MIN.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.0/LeonidaID_MIN.elf) (`26.19 MiB`) |
+| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`100%`) | [LeonidaID_ID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_ID.elf) (`26.00 MiB`) |
+| **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [LeonidaID_JV.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_JV.elf) (`26.65 MiB`) |
+| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Included (`100%`) | [LeonidaID_SU.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_SU.elf) (`27.26 MiB`) |
+| **Minang** | Baso Minang (`awak` / `waang`) | Included (`100%`) | [LeonidaID_MIN.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.2.1/LeonidaID_MIN.elf) (`26.19 MiB`) |
 
 > **Transparency Note:** All translations in this project are generated using LLMs (**gpt-6-luna** and **haiku5.5**) with custom dialect guidelines and automated tag validation. If you spot awkward phrasing or translation errors in-game, feedback and reports are welcome.
 
@@ -102,7 +103,7 @@ Street names, character names, brands, and button icons stay intact so everythin
 4. Launch **GTA VI** — a PS5 popup confirms when the patch is active.
 
 ### Option 2 — Manual ELF Loader
-1. Download your chosen `LeonidaID_<CODE>.elf` (`ID`, `JV`, `SU`, or `MIN`) from [Release v0.2.0](https://github.com/heryandp/leonida-id-public/releases/tag/v0.2.0).
+1. Download your chosen `LeonidaID_<CODE>.elf` (`ID`, `JV`, `SU`, or `MIN`) from [Release v0.2.1](https://github.com/heryandp/leonida-id-public/releases/tag/v0.2.1).
 2. Send it to your PS5 using any ELF loader (port `9021`) before or during the game.
 3. Wait for the PS5 notification: `⚡ LeonidaID Aktif: <Language> (Made by hax0rnesia • L1+R1+Bawah: Ganti)`.
 
@@ -124,7 +125,7 @@ Want to listen to **live Indonesian FM radio** while driving around Leonida? Che
 
 - **52 Live Indonesian Stations** (`HTTP` & `HTTPS` MP3 — Hardrock FM, I-Radio, Trax FM, Prambors, Elshinta, RRI Pro 1, Global Radio, V Radio, RDI, Dahlia FM, Suara Giri, and more)
 - **Native Radio Wheel + Controller & Web UI**: Switch stations in-game with **`L3 + D-Pad Left / Right`** or via mobile/PC browser at `http://<PS5-IP>:9095`
-- **Runs Alongside LeonidaID**: Separate ELF & lock port, compatible with **`LeonidaID_<CODE>.elf` (`v0.2.0`)** and `nanoDNS`
+- **Runs Alongside LeonidaID**: Separate ELF & lock port, compatible with **`LeonidaID_<CODE>.elf` (`v0.2.0+`)** and `nanoDNS`
 - **Download**: **[v0.1.0-alpha (Pre-release)](https://github.com/heryandp/leonida-id-radio-public/releases/tag/v0.1.0-alpha)**
 
 ---
