@@ -46,7 +46,7 @@ Street names, character names, brands, and button icons stay intact so everythin
 - **Standalone ELFs Only (`v0.2.0+`):** Starting in `v0.2.0`, the `105 MiB` All-in-One package is discontinued due to PS5 memory pressure (`CE-108255-1`). Pick the single-language `.elf` you want (`~26–27 MiB` each).
 - **Load Order with `LPZ-Framegen`:** Launch **`LeonidaID_<CODE>.elf` before `LPZ-Framegen`** so `L1 + R1 + D-Pad Down` remains active even if `LPZ` is disabled mid-game.
 - **Translation Polish (`v0.2.1`):** Contextual cleanup across `id`, `jv`, `su`, and `min` replacing awkward literal `"tai"` / `"taek"` / `"tahi"` expressions with natural equivalents (`sial` / `sialan` / `omong kosong` / `urusan`).
-- **Companions Supported (`v0.2.0+`):** Non-overlapping `.text` cave & `.bss` slot layout with **LPZ-Framegen**, **LeonidaLoader**, **VI-Patch**, **BackPork**, **CheatRunner**, and **LeonidaID Radio**.
+- **Companions Supported (`v0.2.1` Fix):** Replaced `kernel_mprotect` with direct physical CR3+dmap writes (`phys_rw`, FW `1.00–13.60`), added a 3-second startup wait after `eboot.bin` detection, and placed LeonidaID high-to-low in `.text` (`0x08f6b400..0x08f6b97f`) so it never collides with **VI-Patch** (`Weather fix` `0x0936a400`, `Freecam`), **ps-patch-system**, **LPZ-Framegen**, **LeonidaLoader**, **BackPork**, **CheatRunner**, or **LeonidaID Radio**.
 - **Translation Scope:** This payload only patches in-game text and subtitles. It does **not** fix game bugs, crashes, or frame-rate/performance issues.
 
 ---
