@@ -19,7 +19,7 @@
 
 ## About
 
-**LeonidaID** translates **GTA VI** story dialogue, NPC conversations, cutscenes, menus, HUD, and controller prompts in real time on PS5 — and replaces loading screens, vehicle brand emblems, pause menu branding, and DualSense Settings diagrams in memory **without modifying any game files on disk**.
+**LeonidaID** translates **GTA VI** story dialogue, NPC conversations, cutscenes, menus, HUD, and controller prompts in real time on PS5 — and replaces loading screens, boot intro stinger, vehicle brand emblems, pause/chapter/menu branding, smartphone UI/wallpapers, and DualSense Settings diagrams in memory **without modifying any game files on disk**.
 
 Street names, character names, brands, weapon categories, and button icons stay intact so everything remains clear and authentic to the game.
 
@@ -33,8 +33,8 @@ Street names, character names, brands, weapon categories, and button icons stay 
 | :--- | :--- |
 | **Game & Version** | Grand Theft Auto VI (`EP1004-PPSA38500_00`, v`01.002.001`) |
 | **Text Coverage** | **575,000+ lines** covering Story, Missions, NPCs, Cutscenes, Menus, HUD, and Minigames |
-| **+62 Visual Packs** | **37 Loading Screens** (`146` custom textures), **45 Real Vehicle Brand Logos**, **VI LeonidaID** Pause Menu emblem, and **Limited Edition DualSense** diagram (`splash-assets-v1`) |
-| **Auto Sync & Hotfix** | BearSSL HTTPS **SHA-256 asset checker** (`assets_sha256.txt`), **OTA Hotfix Packs** (`hotfix-v1`), and local TSV overrides (`/data/GTA6-ID/overrides/`) |
+| **+62 Visual Packs** | **37 Loading Screens** (`146` textures), **30fps Intro Stinger** (`RSG_STINGER.bk2`), **45 Vehicle Logos**, **VI LeonidaID** + **Nusantara Menu BGs** + **19 Chapter Titles**, **42 Phone App Icons + 21 Stock iOS Wallpapers**, and **Limited Edition DualSense** (`splash-assets-v1`) |
+| **Auto Sync & Hotfix** | BearSSL HTTPS **SHA-256 asset checker** (`assets_sha256.txt`), **OTA Hotfix Packs** (`hotfix-v1`), **LeonidaMenu v0.6 OTA** (`/data/leonida/lang/language.json`), and local TSV overrides (`/data/GTA6-ID/overrides/`) |
 | **Safe & Clean** | Streams textures over `64 KB` shared memory (`0 MB` RAM cache); original game files remain untouched |
 | **Instant Switcher** | Press **`L1 + R1 + D-Pad Down`** anytime to toggle **Selected Language ↔ OFF (English)** |
 | **Compatibility** | Works alongside **LPZ-Framegen**, **LeonidaLoader**, **VI-Patch**, **BackPork**, **CheatRunner**, and **LeonidaID Radio** |
@@ -45,10 +45,13 @@ Street names, character names, brands, weapon categories, and button icons stay 
 ## What's New in `v0.3.0`
 
 - **37 Indonesian (+62) Loading Screens (`146` textures):** Authentic GTA VI cel-shaded parody artwork featuring viral Indonesian creators & celebrities with modest attire and Nusantara accents, downloaded once from [`splash-assets-v1`](https://github.com/heryandp/leonida-id-public/releases/tag/splash-assets-v1) and streamed over `64 KB` shared memory.
+- **Custom 30fps Intro Stinger (`RSG_STINGER.bk2`):** Replaces the boot Rockstar stinger video (`1920x1080` `30 fps` with original audio) via a `BinkOpen` (`BINKFROMMEMORY`) hook with BearSSL SHA-256 OTA sync (`/data/GTA6-ID/assets/stinger/RSG_STINGER.bk2`).
 - **45 Real Vehicle Brand Logos (`vehicle_brands.ls62`):** Replaces `blip_vehicle_brand_*` HUD and catalog emblems with real-world automotive and motorcycle marques.
-- **Custom Pause Menu & DualSense Skin (`ui_branding.ls62`, `platform_ui.tt62`):** Replaces the Pause Menu `VI` emblem with **VI LeonidaID** and themes the Settings controller diagram via an AMPR vtable hook (launch the ELF before GTA VI starts so `platform.ttpf` is intercepted on load).
-- **BearSSL SHA-256 Asset Auto-Sync (`assets_sha256.txt`):** Verifies cached packs on startup against `splash-assets-v1` and re-downloads only modified or corrupted packs (falls back cleanly to disk cache when offline).
-- **OTA Translation Hotfix Packs (`hotfix-v1` → `/data/GTA6-ID/hotfix/`):** Automatically checks and hot-reloads delta `hotfix_<lang>.pack` updates in shared memory without rebuilding or re-downloading full ELFs.
+- **Expanded UI Branding (`ui_branding.ls62`, `51` textures):** Replaces the Pause Menu `VI` emblem with **VI LeonidaID**, themes `7` menu backgrounds with Nusantara motifs (Monas, Komodo, Prambanan, Gunungan, Cenderawasih, Batik Fan), translates `19` chapter titles (`PROLOG` – `BAB V`), and refreshes `24` map `blip_app_*` icons.
+- **Smartphone Icons & Stock iOS Wallpapers (`ttdb_ui_phone.tt62`, `63` textures):** Uses a 2nd AMPR `.ttpf` target (`ttdb_ui.ttpf`) to replace `42` in-phone app icons (`128x128` + `64x64`) and `21` official Apple stock iOS 14–17 wallpapers (`512x1024`).
+- **GTA VI DualSense Skin (`platform_ui.tt62`):** Themes the Settings controller diagram via the AMPR vtable hook (launch the ELF before GTA VI starts so `.ttpf` packs are intercepted on load).
+- **BearSSL SHA-256 Asset Auto-Sync (`assets_sha256.txt`):** Verifies all `41` cached packs + `RSG_STINGER.bk2` (`42` entries) at startup against `splash-assets-v1` and re-downloads only modified or corrupted files (falls back cleanly to disk cache offline).
+- **OTA Translation Hotfixes & LeonidaMenu v0.6 Sync (`hotfix-v1`):** Automatically hot-reloads delta `hotfix_<lang>.pack` files and keeps `/data/leonida/lang/language.json` (`2,418` translated menu strings) updated for `LeonidaID_ID.elf`.
 - **Local TSV Translation Overrides (`/data/GTA6-ID/overrides/override_<lang>.tsv`):** Drop-in 2-column (`<hash>\t<new_text>`) or 3-column (`<hash>\t<orig_text>\t<new_text>`) override files reloaded on every game launch (`local override > OTA hotfix > embedded pack`).
 - **Terminology Polish Across All 5 Languages:** Preserves natural terms (`Shotgun`, `Assault Rifle`, `Tactical Rifle`, `Sniper Rifle`, named `... Sniper` rifles, and `Buck Me`) while refining `Magasin`, `Topi`, `Masker Buff`, and `Sandal Selop`.
 
@@ -57,10 +60,10 @@ Street names, character names, brands, weapon categories, and button icons stay 
 ## Known Issues & Compatibility
 
 - **Standalone ELFs Only (`v0.2.0+`):** Pick the single-language `.elf` matching your preferred subtitle language (`~26–27 MiB` each).
-- **Load Order with `LPZ-Framegen` & DualSense Hook:** Launch **`LeonidaID_<CODE>.elf` before starting GTA VI and before `LPZ-Framegen`** so `L1 + R1 + D-Pad Down` remains active and `platform.ttpf` is hooked on load.
-- **Categorized Asset Paths (`/data/GTA6-ID/assets/`):** Asset packs are organized into `loading_screens/`, `vehicle_brands/`, and `ui_branding/` (legacy `/data/GTA6-ID/loading_screens/` files are migrated automatically without re-downloading).
+- **Load Order with `LPZ-Framegen` & AMPR Hook:** Launch **`LeonidaID_<CODE>.elf` before starting GTA VI and before `LPZ-Framegen`** so `L1 + R1 + D-Pad Down` remains active and `platform.ttpf` / `ttdb_ui.ttpf` are hooked on load.
+- **Categorized Asset Paths (`/data/GTA6-ID/assets/`):** Asset packs are organized into `loading_screens/`, `vehicle_brands/`, `ui_branding/`, and `stinger/` (legacy `/data/GTA6-ID/loading_screens/` files are migrated automatically without re-downloading).
 - **Game Close, PS5 User Switch & ELF Reload (`v0.2.2+`):** Re-sending any `LeonidaID_<CODE>.elf` uses UDP `"LIDQ"` on port `49661` to cleanly unhook and replace the running daemon — no PS5 reboot required.
-- **Leonida Menu Indonesian UI (`LeonidaID_ID.elf`):** Automatically writes validated Indonesian `/data/leonida/language.json` (`1,731` translated menu strings) on startup.
+- **LeonidaMenu v0.6 Indonesian UI (`LeonidaID_ID.elf`):** Automatically writes and OTA-syncs `/data/leonida/lang/language.json` (`2,418` translated menu strings) on startup.
 - **Companions & Conflict Protection:** Uses a dedicated `64 KB` executable block at `base + 0x0e840000` compatible with **VI-Patch** (`0xE800000..0xE840000`), **ps-patch-system**, **LPZ-Framegen**, **LeonidaLoader**, **BackPork**, **CheatRunner**, and **LeonidaID Radio**. Runtime conflict detection restores hooks and frees `/gta6id` shared memory cleanly if overwritten.
 
 ---
@@ -69,9 +72,9 @@ Street names, character names, brands, weapon categories, and button icons stay 
 
 | Language | Style / Dialect | Status | Download (`v0.3.0`) |
 | :--- | :--- | :--- | :--- |
-| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`100%`) | [LeonidaID_ID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.3.0/LeonidaID_ID.elf) (`26.25 MiB`) |
+| **Indonesian** | Casual Everyday (`gue` / `lo`) | Included (`100%`) | [LeonidaID_ID.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.3.0/LeonidaID_ID.elf) (`26.28 MiB`) |
 | **Javanese** | Ngapak Banyumasan (`inyong` / `ko`) | Included (`100%`) | [LeonidaID_JV.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.3.0/LeonidaID_JV.elf) (`26.84 MiB`) |
-| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Included (`100%`) | [LeonidaID_SU.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.3.0/LeonidaID_SU.elf) (`27.44 MiB`) |
+| **Sundanese** | Loma / Kasar (`aing` / `maneh`) | Included (`100%`) | [LeonidaID_SU.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.3.0/LeonidaID_SU.elf) (`27.45 MiB`) |
 | **Minang** | Baso Minang (`awak` / `waang`) | Included (`100%`) | [LeonidaID_MIN.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.3.0/LeonidaID_MIN.elf) (`26.36 MiB`) |
 | **Betawi** | Betawi / Spoken Jakarta (`gue` / `lu`) | Included (`100%`) | [LeonidaID_BTW.elf](https://github.com/heryandp/leonida-id-public/releases/download/v0.3.0/LeonidaID_BTW.elf) (`26.09 MiB`) |
 
@@ -82,6 +85,11 @@ Street names, character names, brands, weapon categories, and button icons stay 
 ## Screenshots
 
 <table>
+  <tr>
+    <td><a href="assets/screenshots/screenshot_12.jpg"><img src="assets/screenshots/screenshot_12.jpg" alt="LeonidaID Phone UI Icons" /></a></td>
+    <td><a href="assets/screenshots/screenshot_13.jpg"><img src="assets/screenshots/screenshot_13.jpg" alt="LeonidaID Stock iOS Wallpapers Picker" /></a></td>
+    <td><a href="assets/screenshots/screenshot_14.jpg"><img src="assets/screenshots/screenshot_14.jpg" alt="LeonidaID Phone UI with iOS Wallpaper" /></a></td>
+  </tr>
   <tr>
     <td><a href="assets/screenshots/screenshot_01.jpg"><img src="assets/screenshots/screenshot_01.jpg" alt="LeonidaID Screenshot 1" /></a></td>
     <td><a href="assets/screenshots/screenshot_02.jpg"><img src="assets/screenshots/screenshot_02.jpg" alt="LeonidaID Screenshot 2" /></a></td>
@@ -115,7 +123,7 @@ Street names, character names, brands, weapon categories, and button icons stay 
    https://raw.githubusercontent.com/heryandp/leonida-id-public/main/payloads.json
    ```
 3. Download and run your preferred language edition (**`LeonidaID (Indonesian / Javanese / Sundanese / Minang / Betawi)`**) from the dashboard.
-4. Launch **GTA VI** with an internet connection on first launch so the `40` visual asset packs download automatically.
+4. Launch **GTA VI** with an internet connection on first launch so all `41` visual packs and `RSG_STINGER.bk2` download automatically.
 
 ### Option 2 — Manual ELF Loader
 1. Download your chosen `LeonidaID_<CODE>.elf` (`ID`, `JV`, `SU`, `MIN`, or `BTW`) from [Release v0.3.0](https://github.com/heryandp/leonida-id-public/releases/tag/v0.3.0).
@@ -147,7 +155,7 @@ Want to listen to **live Indonesian FM radio** while driving around Leonida? Che
 
 ## Content Creator & Attribution Notice
 
-If you use any **LeonidaID** assets, translations, loading screen artwork, vehicle brand logos, custom UI branding, DualSense skin, or showcase gameplay footage using this mod in **livestreams, YouTube videos, TikTok/Reels, articles, or social media posts**, **please credit the source visibly** in your description, overlay, or caption:
+If you use any **LeonidaID** assets, translations, loading screen artwork, intro stinger, vehicle brand logos, UI branding, DualSense skin, phone icons/wallpapers, or showcase gameplay footage using this mod in **livestreams, YouTube videos, TikTok/Reels, articles, or social media posts**, **please credit the source visibly** in your description, overlay, or caption:
 
 > **Mod Source:** **LeonidaID** by **hax0rnesia** — https://github.com/heryandp/leonida-id-public
 
