@@ -54,6 +54,7 @@ Street names, character names, brands, weapon categories, and button icons stay 
 - **OTA Translation Hotfixes & LeonidaMenu v0.6 Sync (`hotfix-v1`):** Automatically hot-reloads delta `hotfix_<lang>.pack` files and keeps `/data/leonida/lang/language.json` (`2,418` translated menu strings) updated for `LeonidaID_ID.elf`.
 - **Local TSV Translation Overrides (`/data/GTA6-ID/overrides/override_<lang>.tsv`):** Drop-in 2-column (`<hash>\t<new_text>`) or 3-column (`<hash>\t<orig_text>\t<new_text>`) override files reloaded on every game launch (`local override > OTA hotfix > embedded pack`).
 - **Terminology Polish Across All 5 Languages:** Preserves natural terms (`Shotgun`, `Assault Rifle`, `Tactical Rifle`, `Sniper Rifle`, named `... Sniper` rifles, and `Buck Me`) while refining `Magasin`, `Topi`, `Masker Buff`, and `Sandal Selop`.
+- **Simple Config File (`/data/GTA6-ID/config.txt`):** Auto-created on first launch with 3 toggles (`intro_stinger=1`, `loading_screen=1`, `ota=1`) to disable the intro stinger, loading screens, or OTA checks while keeping subtitles, vehicle logos, UI branding, DualSense, phone UI, and LeonidaMenu active.
 
 ---
 
@@ -129,6 +130,27 @@ Street names, character names, brands, weapon categories, and button icons stay 
 1. Download your chosen `LeonidaID_<CODE>.elf` (`ID`, `JV`, `SU`, `MIN`, or `BTW`) from [Release v0.3.0](https://github.com/heryandp/leonida-id-public/releases/tag/v0.3.0).
 2. Send it to your PS5 using any ELF loader (port `9021`) before starting GTA VI.
 3. Wait for the PS5 notification: `⚡ LeonidaID Aktif: <Language> (Made by hax0rnesia • L1+R1+Bawah: Ganti)`.
+
+---
+
+## Configuration (`/data/GTA6-ID/config.txt`)
+
+LeonidaID automatically creates `/data/GTA6-ID/config.txt` on first launch (`1` = ON, `0` = OFF):
+
+```ini
+# LeonidaID Config (1 = ON, 0 = OFF)
+intro_stinger=1
+loading_screen=1
+ota=1
+```
+
+| Key | Default | Description |
+| :--- | :---: | :--- |
+| `intro_stinger` | `1` | Set to `0` to disable custom `RSG_STINGER.bk2` replacement and keep Rockstar's original boot stinger |
+| `loading_screen` | `1` | Set to `0` to keep original GTA VI loading screens and skip downloading `loading_screen_*.ls62` packs |
+| `ota` | `1` | Set to `0` for offline mode (skips background GitHub checks; cached local hotfixes & overrides still load) |
+
+> **Note:** Language/subtitles, vehicle logos, UI branding, DualSense skin, phone UI/wallpapers, and LeonidaMenu language remain active. Restart GTA VI or re-send the ELF after editing `config.txt`.
 
 ---
 
