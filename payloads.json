@@ -12,8 +12,8 @@
       "description": "GTA VI PS5 Indonesian Subtitle Patch (L1+R1+Down: ON/OFF)",
       "category": "Game Patches",
       "icon_key": "leonida-id",
-      "checksum": "b07a7cc299ea36f76c16e0acea8f8a422ab36f8e93168e8e1220d1b9b1c358a8",
-      "last_update": "2026-12-06"
+      "checksum": "9a2431e1cdc98ba86703dedfb0536e1f031eb8505da8893c33a3f174150f9092",
+      "last_update": "2026-12-10"
     },
     {
       "id": "leonida-id-jv",
@@ -25,8 +25,8 @@
       "description": "GTA VI PS5 Javanese Ngapak Subtitle Patch (L1+R1+Down: ON/OFF)",
       "category": "Game Patches",
       "icon_key": "leonida-id",
-      "checksum": "40ba1f191be43ab13e98707369846127588e6923fbed2cbd14a7b735eaf59be1",
-      "last_update": "2026-12-06"
+      "checksum": "a200e6fbe0518d4271adc9e8f591ceb8701a8b2d1cf12bbc4f6eacc0e9583c30",
+      "last_update": "2026-12-10"
     },
     {
       "id": "leonida-id-su",
@@ -38,8 +38,8 @@
       "description": "GTA VI PS5 Sundanese Subtitle Patch (L1+R1+Down: ON/OFF)",
       "category": "Game Patches",
       "icon_key": "leonida-id",
-      "checksum": "ccdc729d990271a02a12bf2cd33467c437e54688bc3d571d068d20c00136ee2e",
-      "last_update": "2026-12-06"
+      "checksum": "6cbc4170a733d3923072b4bcfdcb9b5e91c4128133bfc381c8efe46b1823c688",
+      "last_update": "2026-12-10"
     },
     {
       "id": "leonida-id-min",
@@ -51,8 +51,8 @@
       "description": "GTA VI PS5 Baso Minang Subtitle Patch (L1+R1+Down: ON/OFF)",
       "category": "Game Patches",
       "icon_key": "leonida-id",
-      "checksum": "0724b449f51bd977c456b5c51bce22ce63c924032c78050476d4b4d3172a8543",
-      "last_update": "2026-12-06"
+      "checksum": "e7ade0872c07126def29b1afb995a2b54f9514c6f5df845ce887d6960a46212a",
+      "last_update": "2026-12-10"
     },
     {
       "id": "leonida-id-btw",
@@ -64,8 +64,8 @@
       "description": "GTA VI PS5 Betawi Subtitle Patch (L1+R1+Down: ON/OFF)",
       "category": "Game Patches",
       "icon_key": "leonida-id",
-      "checksum": "9cb4759eb414c699641fcc6e4676387f3538475cfb9abd0ee5d46b6638c8d470",
-      "last_update": "2026-12-06"
+      "checksum": "4413fbd43b2882c2467cb338e11d3406cb83bd8bfa174d46bb7663e48fa2fc3b",
+      "last_update": "2026-12-10"
     }
   ]
 }
