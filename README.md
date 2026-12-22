@@ -35,7 +35,8 @@ Street names, character names, brands, weapon categories, and button icons stay 
 | **Text Coverage** | **575,000+ lines** covering Story, Missions, NPCs, Cutscenes, Menus, HUD, and Minigames |
 | **+62 Visual Packs** | **37 Loading Screens** (`146` textures), **30fps Intro Stinger** (`RSG_STINGER.bk2`), **45 Vehicle Logos**, **VI LeonidaID** + **Nusantara Menu BGs** + **19 Chapter Titles**, **42 Phone App Icons + 21 Stock iOS Wallpapers**, and **Limited Edition DualSense** (`splash-assets-v1`) |
 | **Auto Sync & Hotfix** | BearSSL HTTPS **SHA-256 asset checker** (`assets_sha256.txt`), **OTA Hotfix Packs** (`hotfix-v1`), **LeonidaMenu v0.6 OTA** (`/data/leonida/lang/language.json`), and local TSV overrides (`/data/GTA6-ID/overrides/`) |
-| **Safe & Clean** | Streams textures over `64 KB` shared memory (`0 MB` RAM cache); original game files remain untouched |
+| **Install Options** | Runtime **ELF payload** (all 5 languages + intro/loading screens) **or** standalone **Update fPKG** (`01.002.001` base, Indonesian, no ELF needed) |
+| **Safe & Clean** | ELF mode streams textures over `64 KB` shared memory (`0 MB` RAM cache) without touching disk; Update fPKG patches `5` files in-place (`+0 B / -0 B`, `eboot.bin` untouched) |
 | **Instant Switcher** | Press **`L1 + R1 + D-Pad Down`** anytime to toggle **Selected Language ↔ OFF (English)** |
 | **Compatibility** | Works alongside **LPZ-Framegen**, **LeonidaLoader**, **VI-Patch**, **BackPork**, **CheatRunner**, and **LeonidaID Radio** |
 | **Author** | `hax0rnesia` |
@@ -130,6 +131,33 @@ Street names, character names, brands, weapon categories, and button icons stay 
 1. Download your chosen `LeonidaID_<CODE>.elf` (`ID`, `JV`, `SU`, `MIN`, or `BTW`) from [Release v0.3.0](https://github.com/heryandp/leonida-id-public/releases/tag/v0.3.0).
 2. Send it to your PS5 using any ELF loader (port `9021`) before starting GTA VI.
 3. Wait for the PS5 notification: `⚡ LeonidaID Aktif: <Language> (Made by hax0rnesia • L1+R1+Bawah: Ganti)`.
+
+### Option 3 — Standalone Update fPKG (`01.002.001` Base, Indonesian Only)
+
+No runtime ELF payload required — zero overhead and zero audio stutter. Built specifically for **GTA VI `EP1004-PPSA38500_00` base `01.002.001`** (`01.002.001` → `01.002.002`, built with **Onix Hub v18**).
+
+- **Download:** [https://gofile.io/d/8IrmNCoU](https://gofile.io/d/8IrmNCoU)
+- **Password:** `leonidaid`
+- **Filename:** `EP1004-PPSA38500_00-GRANDTHEFTAUTO00_onix_patched_3.pkg`
+- **Size:** `763.50 MiB` (`800,585,329` bytes)
+- **SHA-256:** `0d1db1a621a916f02fc9c7983d3a92758d6f68c61f0d24c8ce65484386e7d97e`
+
+**Included (5 files, `+0 B / -0 B`):**
+- `data_concat.rpf` — `319,850` Bahasa Indonesia rows in the **Русский (Russian)** slot (includes `hotfix-v1`)
+- `textures_concat.rpf` — `96/96` textures (UI branding, Nusantara menu BGs, chapter titles, 45 vehicle brand logos)
+- `data/ttdb/ui/platform.ttpf` — `1/1` Limited Edition DualSense diagram
+- `data/ttdb/vehicles/ttdb_vehicles.ttpf` — `7/7` vehicle emblem textures
+- `data/ttdb/ui/ttdb_ui.ttpf` — `63/63` phone app icons & stock iOS wallpapers
+
+> **Not included:** Intro stinger & loading screens remain original, and **`eboot.bin` is untouched** (prevents `CE-108255-1`).
+
+**Install steps:**
+1. Make sure clean base **`01.002.001`** (`EP1004-PPSA38500_00-GRANDTHEFTAUTO00.pkg`) is installed.
+2. Install the `.pkg` via **Debug Settings → Game → Package Installer** (or **Onix Hub**).
+3. **Do not send/run `LeonidaID.elf`** when using this Update fPKG.
+4. Set your PS5 / game language to **Русский (Russian)** — all text appears in **Bahasa Indonesia**.
+
+> **Note:** PS5 `LIH` updates merge directly into `/user/app/PPSA38500/app.pkg` and cannot be uninstalled separately without reinstalling the base game. Only compatible with the matching `01.002.001` base digest.
 
 ---
 
