@@ -136,7 +136,8 @@ Street names, character names, brands, weapon categories, and button icons stay 
 
 No runtime ELF payload required — zero overhead and zero audio stutter. Built for **GTA VI `EP1004-PPSA38500_00`** (`01.002.003`, built with **Onix Hub v18**).
 
-- **Download:** *(upload pending)*
+- **Download:** [https://gofile.io/d/8IrmNCoU](https://gofile.io/d/8IrmNCoU)
+- **Password:** `leonidaid`
 - **Filename:** `EP1004-PPSA38500_00-GRANDTHEFTAUTO00_01_002_003_ID_RUS.pkg`
 - **Size:** `769.88 MiB` (`807,276,169` bytes)
 - **SHA-256:** `3c3b69ad1f9ff2f98a9a9b7eadcd749589970c61c3db5e50c732d6e4f2a51324`
@@ -152,9 +153,9 @@ No runtime ELF payload required — zero overhead and zero audio stutter. Built 
 
 > **Not included:** Intro stinger & loading screens remain original, and **`eboot.bin` is untouched** (prevents `CE-108255-1`). Voice audio remains English.
 
-**Install steps:**
-1. Built as a chained update on top of `01.002.002` (base `01.002.001`).
-2. Install the `.pkg` via **Debug Settings → Game → Package Installer** (or **Onix Hub**).
+**Install steps (required order: `01.002.001` → `01.002.002` → `01.002.003`):**
+1. Make sure clean base **`01.002.001`** (`EP1004-PPSA38500_00-GRANDTHEFTAUTO00.pkg`) is installed.
+2. Install **`01.002.002`** first, then install **`01.002.003`** (`EP1004-PPSA38500_00-GRANDTHEFTAUTO00_01_002_003_ID_RUS.pkg`) via **Debug Settings → Game → Package Installer** (or **Onix Hub**).
 3. **Do not send/run `LeonidaID.elf`** when using this Update fPKG.
 4. Set your PS5 / game language to **Русский (Russian)** — menus, HUD, and dialogue subtitles appear in **Bahasa Indonesia**.
 
